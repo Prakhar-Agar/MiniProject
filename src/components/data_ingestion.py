@@ -54,3 +54,6 @@ if __name__ == "__main__":
 
     model_trainer = ModelTrainer()
     r2_score = model_trainer.initiate_model_trainer(train_arr, test_arr)
+    logging.info(f"R2 score is: {r2_score}")
+    print(f"R2 score is: {r2_score}")
+    
